@@ -8,10 +8,10 @@ Este projeto foi desenvolvido com uma arquitetura Fullstack separada (Microsserv
 
 O código deste projeto está dividido em dois repositórios dedicados. Clique nos links abaixo para explorar o código, documentação e instruções de execução de cada camada:
 
-### 🎨 [👉 Repositório do Frontend (Angular)]([https://github.com/SEU_USUARIO/tiny-route-frontend](https://github.com/PablineSantos/TinyRoute-Frontend))
+### 🎨 [👉 Repositório do Frontend (Angular)]([https://github.com/SEU_USUARIO/tiny-route-frontend](https://github.com/PablineSantos/TinyRoute-Frontend])
 Interface de usuário responsiva e dinâmica construída com **Angular 21**, Standalone Components, Signals e RxJS.
 
-### ⚙️ [👉 Repositório do Backend (Java/Spring Boot)][(https://github.com/SEU_USUARIO/tiny-route-backend](https://github.com/PablineSantos/TinyRoute-Backend))
+### ⚙️ [👉 Repositório do Backend (Java/Spring Boot)]([https://github.com/SEU_USUARIO/tiny-route-backend](https://github.com/PablineSantos/TinyRoute-Backend])
 API RESTful robusta responsável pelas regras de negócio, geração de hashes, autenticação (JWT) e integração com banco de dados PostgreSQL.
 
 ---
