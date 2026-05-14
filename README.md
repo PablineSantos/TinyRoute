@@ -46,7 +46,7 @@ O ecossistema baseia-se em tecnologias consolidadas no mercado corporativo:
 | Camada | Tecnologia Principal | Bibliotecas e Padrões Aplicados |
 | :--- | :--- | :--- |
 | **Frontend** | Angular 21 | TypeScript, Signals, RxJS, Interceptors, Guards |
-| **Backend** | Java 17 | Spring Boot 3, Spring Data JPA, Spring Security, JWT, Lombok |
+| **Backend** | Java 21 | Spring Boot 4, Spring Data JPA, Spring Security, JWT, Lombok |
 | **Database** | PostgreSQL | Relacionamento 1:N (Users -> URLs), Hibernate (DDL Update) |
 
 ---
